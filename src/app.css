@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+@import 'tailwindcss';
+
+@theme {
+	--font-geist: 'Geist', sans-serif;
+	--color-primary: #ebece6;
+	--color-secondary: #002a5a;
+	--color-tsecondary: #004a9e;
+}
